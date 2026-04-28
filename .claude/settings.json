@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg -i \"C:/Users/richi/OneDrive/Desktop/Camille Mormal - Godly.mp4\" -vf \"fps=1/3\" -q:v 2 \"C:/Users/richi/OneDrive/Desktop/frame_%03d.jpg\")",
+      "Read(//c/Users/richi/OneDrive/Desktop/**)",
+      "Read(//c/Users/richi/AppData/Local/Temp/**)",
+      "Read(//c/Users/richi/Downloads/**)",
+      "Bash(mkdir -p \"C:/Users/richi/OneDrive/Desktop/WEBSITE KOWOO9/public/foto/camera-frames\")",
+      "Bash(powershell -command \"Expand-Archive -Path 'C:\\\\Users\\\\richi\\\\OneDrive\\\\Desktop\\\\ezgif-3595188f6ecdf0c5-jpg.zip' -DestinationPath '.' -Force\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

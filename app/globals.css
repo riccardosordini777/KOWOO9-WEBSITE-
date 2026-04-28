@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* ── Boska Variable Italic — self-hosted da Fontshare ── */
+@font-face {
+  font-family: 'Boska';
+  src: url('/fonts/Boska-VariableItalic.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ── Tipografia: Inter (sans, body) + Boska (serif italic, accenti editoriali) ── */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Boska', ui-serif, Georgia, serif;
+}
+
+/* Utility: highlight editoriale Boska italic — stile magazine fotografico premium */
+.em-serif {
+  font-family: 'Boska', ui-serif, Georgia, serif;
+  font-style: italic;
+  font-weight: 300;
+  letter-spacing: 0.015em;
+  line-height: 1.15;
+}
+
+/* ── Reduced motion: rispetta la preferenza di sistema ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Focus ring visibile: accessibilità da tastiera ── */
+:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ── Smooth scroll per il container About ── */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── iOS: evita zoom automatico su input ── */
+@supports (-webkit-touch-callout: none) {
+  input, textarea, select {
+    font-size: 16px;
+  }
+}
+
+/* ── Overflow body: no horizontal scroll mobile ── */
+body {
+  overflow-x: hidden;
+}
