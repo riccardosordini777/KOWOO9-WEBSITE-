@@ -458,6 +458,26 @@ export default function Portfolio() {
           className="fixed top-0 left-0 right-0 h-[2px] bg-white/70 z-[60] pointer-events-none mix-blend-difference"
         />
 
+        {/* ── Credit badge (fisso, sempre sopra a tutto) ── */}
+        <div className="fixed bottom-4 left-4 md:bottom-6 md:left-6 z-[70] flex flex-col gap-0.5 bg-[#0a0a0a]/60 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-2.5">
+          <a
+            href="https://www.instagram.com/riccardosordini__/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[10px] uppercase tracking-[0.15em] text-white/85 hover:text-white transition-colors"
+          >
+            Sito di <span className="text-white">@riccardosordini__</span>
+          </a>
+          <a
+            href="https://l.instagram.com/?u=https%3A%2F%2Friccardo-portfolio.aureavisual.agency%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGn3dsmjFHXJ_TQld_iZJIdTALBENolz6JEQN55coCMohSKs-Y0lwu1HdQJpps_aem_-z0LOWs6xHgv4K1BYEM-ew&e=AUABZeHswtiilFBZGqM-YhJJ0-DRPEI78B3_L_lI-tbU5yDC0CY6bb9ffPYJp_0AVfaKhmDlO7cWUrKvpogq1SjZKVc0JdhzXRcC2LII2Uj2HiTLAsWRpmLINMlaedXsPeq20Gc"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[10px] uppercase tracking-[0.15em] text-white/50 hover:text-white/80 transition-colors"
+          >
+            Visita il suo portfolio →
+          </a>
+        </div>
+
         {/* ── Loading Screen ── */}
         <AnimatePresence>
           {phase === 'loading' && (
